@@ -66,7 +66,7 @@ from fastapi.middleware.cors import CORSMiddleware
 
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["http://localhost:3000", "https://brainwave.vercel.app"], # Add production domain later
+    allow_origins=["http://localhost:3000", "https://promptalk-frontend.vercel.app", "https://brainwave.vercel.app"], # Add production domain later
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],
